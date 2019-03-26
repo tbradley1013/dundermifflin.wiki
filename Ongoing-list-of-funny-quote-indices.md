@@ -4,7 +4,7 @@ Curated quote index vector:
 
 ```r
 quote_idx <- c(
-  2480, 17703, 3878
+  2480, 17703, 3878, 31359
 )
 ```
 
